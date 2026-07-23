@@ -33,6 +33,7 @@ WhymyCat 不是凭空冒出来的想法,而是从一段完整的调研 + 头脑�
 | [`docs/06-mvp-and-roadmap.md`](docs/06-mvp-and-roadmap.md) | MVP 建设顺序、定价、护城河、变现、下一步 |
 | [`docs/07-sources.md`](docs/07-sources.md) | 全部引用来源清单(按主题 + 可信度标注) |
 | [`docs/08-gstack-review.md`](docs/08-gstack-review.md) | 用 gstack(YC CEO Garry Tan 的开源工序包)方法论做的项目评审:六问答卷、发现清单、两道验证门 |
+| [`docs/10-vet-handoff-template.md`](docs/10-vet-handoff-template.md) | 就诊前小结模板 v1:兽医信任研究、一页纸英文模板、两个填充示例、兽医访谈工具包(验证门 1 的交付物) |
 
 ---
 
